@@ -1,9 +1,8 @@
-# Dr. Beckers prototypes
+# Dr. Beckers
 
-## Homepage prototype v1
+Client-facing work for Dr. B.-Digitec.
 
-- Source: [`homepage-prototype-v1/`](./homepage-prototype-v1/)
-- Live: <https://digitalmovementuk.github.io/dr-beckers/homepage-prototype-v1/>
-
-The live prototype is published automatically through GitHub Pages.
+- Homepage prototype v1: https://digitalmovement.uk/dr-beckers/homepage-prototype-v1/
+- SEO audit: https://digitalmovement.uk/dr-beckers/seo-audit/
+- Digital Movement value overview: https://digitalmovement.uk/dr-beckers/value-by-digitalmovement/
 
