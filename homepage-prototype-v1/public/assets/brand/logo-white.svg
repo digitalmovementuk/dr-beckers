@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="682" viewBox="0 0 2048 682" aria-labelledby="title desc">
+  <title>Dr. B.-Digitec – Digitale Zahntechnik GmbH</title>
+  <desc id="desc">Logo mit gelbem Kreissymbol, schwarzem Smiley und weißer Typografie auf transparentem Hintergrund.</desc>
+  <circle cx="220" cy="345" r="173" fill="#eaff00"></circle>
+  <path d="M130 324 C130 456 314 456 314 324" fill="none" stroke="#000000" stroke-width="31" stroke-linecap="round"></path>
+  <text x="420" y="360" font-family="Inter, Arial, Helvetica, sans-serif" font-size="220" font-weight="900" letter-spacing="-2" fill="#ffffff">Dr. B.-Digitec</text>
+  <text x="420" y="510" font-family="Inter, Arial, Helvetica, sans-serif" font-size="160" font-weight="300" letter-spacing="-1.2" fill="#ffffff">Digitale Zahntechnik</text>
+  <text x="2002" y="509" font-family="Inter, Arial, Helvetica, sans-serif" font-size="91" font-weight="300" letter-spacing="-1.5" fill="#ffffff" transform="rotate(-90 2002 509)">GmbH</text>
+</svg>
