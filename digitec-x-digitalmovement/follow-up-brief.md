@@ -60,7 +60,7 @@ Praxen sammeln → Inhaber finden und prüfen → Kontakte aufwärmen → Kontak
 **900 € / Monat**
 
 - Recherche relevanter Themen für Praxisinhaber
-- 3 Post-Vorschläge pro Monat
+- 3 Post-Vorschläge pro Woche
 - Titel, Kernbegriffe und Kernaussagen je Post
 - an die Tonalität von Dr. Beckers angelehnt
 - Vorlage für die finale Erstellung durch Dr. Beckers
