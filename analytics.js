@@ -1,13 +1,13 @@
 /*
  * Digital Movement UK — privacy-first analytics
- * Destination: GTM-M9372893
+ * Destination: Google Analytics 4 — G-3WSHWP27M6
  * Consent: Google Consent Mode v2 (analytics opt-in; advertising always denied)
  */
 (function () {
   "use strict";
 
-  var GTM_ID = "GTM-M9372893";
-  var CONSENT_KEY = "dmuk_analytics_consent_v2";
+  var GA_MEASUREMENT_ID = "G-3WSHWP27M6";
+  var CONSENT_KEY = "dmuk_analytics_consent_v3";
   var RECIPIENT_KEYS = ["dm_recipient", "recipient", "rid", "lead"];
   var MAX_TEXT_LENGTH = 80;
   var consentChoice = readConsent();
@@ -42,7 +42,7 @@
     applyConsent(consentChoice, false);
   }
 
-  loadTagManager();
+  loadGoogleAnalytics();
   prepareRecipientHash();
 
   if (document.readyState === "loading") {
@@ -51,16 +51,18 @@
     initialiseTracking();
   }
 
-  function loadTagManager() {
-    window.dataLayer.push({
-      "gtm.start": Date.now(),
-      event: "gtm.js"
+  function loadGoogleAnalytics() {
+    window.gtag("js", new Date());
+    window.gtag("config", GA_MEASUREMENT_ID, {
+      send_page_view: true,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
     });
     var firstScript = document.getElementsByTagName("script")[0];
-    var gtmScript = document.createElement("script");
-    gtmScript.async = true;
-    gtmScript.src = "https://www.googletagmanager.com/gtm.js?id=" + encodeURIComponent(GTM_ID);
-    firstScript.parentNode.insertBefore(gtmScript, firstScript);
+    var analyticsScript = document.createElement("script");
+    analyticsScript.async = true;
+    analyticsScript.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(GA_MEASUREMENT_ID);
+    firstScript.parentNode.insertBefore(analyticsScript, firstScript);
   }
 
   function readConsent() {
@@ -79,7 +81,7 @@
       localStorage.setItem(CONSENT_KEY, JSON.stringify({
         choice: choice,
         updated_at: new Date().toISOString(),
-        version: 2
+        version: 3
       }));
     } catch (_error) {
       // Consent still applies for the current page if storage is unavailable.
@@ -177,7 +179,8 @@
   function sendEvent(name, parameters) {
     if (consentChoice !== "granted") return;
     var eventParameters = Object.assign({
-      page_variant: getPageVariant()
+      page_variant: getPageVariant(),
+      send_to: GA_MEASUREMENT_ID
     }, parameters || {});
     if (recipientHash) eventParameters.recipient_code = recipientHash;
     window.gtag("event", name, eventParameters);
