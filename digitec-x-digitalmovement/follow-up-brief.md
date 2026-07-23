@@ -1,6 +1,8 @@
 # DIGITEC — DIGITALES WACHSTUM
 
-## LinkedIn | SEO & GEO | Website
+## Digitales Wachstum durch Sichtbarkeit auf
+
+![Google](assets/logo-google.webp) · ![ChatGPT](assets/logo-chatgpt.svg) ChatGPT · ![Claude](assets/logo-claude.svg) · ![Perplexity](assets/logo-perplexity.svg) Perplexity · ![LinkedIn](assets/logo-linkedin.png)
 
 **23. Juli 2026**
 
@@ -65,9 +67,8 @@ Praxen sammeln → Inhaber finden und prüfen → Kontakte aufwärmen → Kontak
 
 </details>
 
-**Gemeinsames Paket:** Paket 1 **900 €** + Paket 2 ~~900 €~~ **600 €** = **1.500 € / Monat**  
-**Aufteilung:** 900 € Automatisierung + 600 € Content-Kalender  
-**Einrichtung:** ~~2.500 €~~ **0 €**
+**Gemeinsames Paket:** Paket 1 **900 €** + Paket 2 ~~900 €~~ **600 €** = **1.500 € / Monat**
+**Aufteilung:** 900 € Automatisierung + 600 € Content-Kalender
 
 ### SEO & GEO
 
@@ -131,8 +132,8 @@ Ein erster visueller Entwurf zeigt, wie Leistungen, Ablauf und Vorteile auf eine
 
 > **Ab Paket 2 (Growth) enthalten:** Die Webseite kommt ohne Extra-Kosten hinzu: ~~7.499 €~~ **0 €**.
 
-> **Digitales Wachstum – Vertrieb und Marketing über**  
-> ![Google](assets/logo-google.webp) · ![ChatGPT](assets/logo-chatgpt.svg) ChatGPT · ![Claude](assets/logo-claude.svg) · ![LinkedIn](assets/logo-linkedin.png)
+> **Digitales Wachstum durch Sichtbarkeit auf**<br>
+> ![Google](assets/logo-google.webp) · ![ChatGPT](assets/logo-chatgpt.svg) ChatGPT · ![Claude](assets/logo-claude.svg) · ![Perplexity](assets/logo-perplexity.svg) Perplexity · ![LinkedIn](assets/logo-linkedin.png)
 
 ## Angebot für Digitec
 
