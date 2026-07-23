@@ -6,7 +6,7 @@
 
 **23. Juli 2026**
 
-> „Digitec nach vorne bringen.“
+> <img src="assets/dr-beckers-portrait.png" width="64" alt="Dr. Markus Beckers"> **„Digitec nach vorne bringen.“**
 
 **Digital Movement · seit 2018 · 100+ 5-Sterne-Google-Bewertungen**  
 [Digital Movement Melbourne ↗](https://www.digitalmovement.com.au/)
@@ -67,7 +67,7 @@ Praxen sammeln → Inhaber finden und prüfen → Kontakte aufwärmen → Kontak
 
 </details>
 
-**Gemeinsames Paket:** Paket 1 **900 €** + Paket 2 ~~900 €~~ **600 €** = **1.500 € / Monat**
+**Gemeinsames Paket:** Paket 1 · LinkedIn-Automatisierung **900 €** + Paket 2 · Content-Kalender ~~900 €~~ **600 €** = **1.500 € / Monat**
 **Aufteilung:** 900 € Automatisierung + 600 € Content-Kalender
 
 ### SEO & GEO
@@ -76,7 +76,7 @@ Praxen sammeln → Inhaber finden und prüfen → Kontakte aufwärmen → Kontak
 
 **GEO** verbessert die Sichtbarkeit in KI-Suchen.
 
-**Plattformen:** ![Google](assets/logo-google.webp) · ![ChatGPT](assets/logo-chatgpt.svg) ChatGPT · ![Claude](assets/logo-claude.svg)
+**Plattformen:** ![Google](assets/logo-google.webp) · ![ChatGPT](assets/logo-chatgpt.svg) ChatGPT · ![Claude](assets/logo-claude.svg) · ![Perplexity](assets/logo-perplexity.svg) Perplexity
 
 **Kernleistungen**
 
@@ -119,7 +119,7 @@ Jedes Paket läuft sechs Monate.
 > **Paket 2 empfohlen:** Growth · 15 neue Seiten.  
 > **Digitec-Seitenumfang:** ~~15 Seiten~~ → ***23 Seiten gesamt***.  
 > **Digitec-Spezial:** ~~2.499 € / Monat~~ → **30 % · 749,70 € Ersparnis** → **1.749,30 € / Monat**.  
-> 6 Monate Mindestvertragslaufzeit. Hinweis: Die Webseite ist ab Paket 2 (Growth) enthalten.  
+> 6 Monate Mindestvertragslaufzeit. Die Website-Entwicklung ist ab SEO-Paket 2 (Growth) ohne Extra-Kosten enthalten.
 > Die SEO-Einrichtung entfällt: ~~2.500 €~~ **0 €**.
 
 ### Website-Prototyp
@@ -130,9 +130,9 @@ Ein erster visueller Entwurf zeigt, wie Leistungen, Ablauf und Vorteile auf eine
 
 **Regulär:** ab 7.499 € einmalig
 
-> **Ab Paket 2 (Growth) enthalten:** Die Webseite kommt ohne Extra-Kosten hinzu: ~~7.499 €~~ **0 €**.
+> **Website-Entwicklung:** Ab SEO-Paket 2 (Growth) ohne Extra-Kosten enthalten: ~~7.499 €~~ **0 €**.
 
-> **Digitales Wachstum durch Sichtbarkeit auf**<br>
+> **Digitales Wachstum – Vertrieb und Marketing über**<br>
 > ![Google](assets/logo-google.webp) · ![ChatGPT](assets/logo-chatgpt.svg) ChatGPT · ![Claude](assets/logo-claude.svg) · ![Perplexity](assets/logo-perplexity.svg) Perplexity · ![LinkedIn](assets/logo-linkedin.png)
 
 ## Angebot für Digitec
@@ -172,8 +172,10 @@ Ein erster visueller Entwurf zeigt, wie Leistungen, Ablauf und Vorteile auf eine
 ### Getrennte Endpreise
 
 **LinkedIn:** 1.500 € / Monat
+**Enthalten:** Automatisierung + Content-Kalender
 
 **SEO & Website:** 1.749,30 € / Monat
+**Enthalten:** 23 Seiten optimiert für SEO und KI · High-End Webseite
 
 **6 Monate Mindestvertragslaufzeit**
 
@@ -308,3 +310,5 @@ Deutschsprachige Inhalte
 ---
 
 Digital Movement UK × Dr. B.-DIGITEC
+
+[LinkedIn](https://www.linkedin.com/company/digitalmovement/) · [Instagram](https://www.instagram.com/digitalmovement.com.au/)
