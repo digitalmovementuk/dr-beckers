@@ -109,6 +109,12 @@
     .core-deliverables{display:grid;gap:6px;margin-top:7px;list-style:none}
     .core-deliverables li{position:relative;padding:8px 10px 8px 25px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--ink-2);font-size:12px;font-weight:600;line-height:1.28}
     .core-deliverables li::before{content:"";position:absolute;left:10px;top:13px;width:6px;height:6px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 4px rgba(255,45,122,.09)}
+    .service-platforms,.platform-brands{display:flex;align-items:center;flex-wrap:wrap;gap:7px}.service-platforms{margin-top:13px}
+    .platform-brand{display:inline-flex;align-items:center;justify-content:center;height:32px;padding:5px 9px;border:1px solid var(--line);border-radius:10px;background:#fff;box-shadow:0 7px 18px rgba(26,14,46,.05)}
+    .platform-brand img{display:block;max-width:100%;object-fit:contain}.platform-brand.linkedin img{width:74px;height:19px}.platform-brand.google img{width:63px;height:20px}.platform-brand.chatgpt{gap:6px}.platform-brand.chatgpt img{width:19px;height:19px}.platform-brand.chatgpt strong{font-family:var(--display);font-size:10px;letter-spacing:-.02em}.platform-brand.claude img{width:66px;height:18px}
+    .platform-disclaimer{display:grid;grid-template-columns:minmax(230px,.75fr) 1.25fr;gap:28px;align-items:center;margin-top:28px;padding:20px 22px;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.78);box-shadow:0 16px 42px rgba(26,14,46,.07);backdrop-filter:blur(14px)}
+    .platform-disclaimer-copy{display:grid;gap:4px}.platform-disclaimer-copy span{font-family:var(--mono);font-size:8px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--purple)}.platform-disclaimer-copy strong{font-family:var(--display);font-size:18px;line-height:1.2}
+    .platform-disclaimer .platform-brands{justify-content:flex-end}.platform-disclaimer .platform-brand{height:40px;min-width:108px;padding:7px 13px}.platform-disclaimer .platform-brand.linkedin img{width:86px;height:21px}.platform-disclaimer .platform-brand.google img{width:70px;height:23px}.platform-disclaimer .platform-brand.chatgpt img{width:21px;height:21px}.platform-disclaimer .platform-brand.chatgpt strong{font-size:11px}.platform-disclaimer .platform-brand.claude img{width:76px;height:20px}
     .topic-price{height:100%;display:flex;flex-direction:column;justify-content:center;border-left:1px solid var(--line);padding-left:25px}.topic-price span{font-family:var(--mono);font-size:8px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.topic-price strong{display:block;font-family:var(--display);font-size:22px;line-height:1.15;margin:6px 0}.topic-price small{font-size:12px;color:var(--muted)}.topic-price small s{color:#9b8fa5}.topic-price small b{margin-left:4px;color:#d6106a}
     .topic-price .price-breakdown{display:block;margin:1px 0 8px;color:var(--purple);font-size:9px;font-weight:700;line-height:1.35}
     .service-detail{border-top:1px solid var(--line);padding:28px 34px 32px;background:linear-gradient(180deg,rgba(248,242,250,.55),#fff)}.detail-head{display:flex;align-items:end;justify-content:space-between;gap:22px;margin-bottom:18px}.detail-label{font-family:var(--mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--purple)}.detail-head p{font-size:14px;color:var(--muted);text-align:right}
@@ -159,6 +165,7 @@
       .offer-topic{justify-content:center;padding:0;text-align:center}.offer-topic strong{font-size:16px}.offer-topic small{display:none}
       .summary-panel{grid-template-columns:1fr}.quote-panel{min-height:220px;text-align:center;align-items:center}.quote-panel blockquote{max-width:12ch}.summary-points{grid-template-columns:1fr}.summary-point{text-align:left;min-height:0}
       .topic-card,.topic-summary{grid-template-columns:1fr;gap:17px;min-height:0;padding:25px 24px;text-align:center}.topic-card.detailed{padding:0}.topic-number{height:auto;justify-content:center;border-right:0;border-bottom:1px solid var(--line);padding-bottom:14px}.topic-title h3{max-width:none;font-size:29px}.topic-copy{font-size:16px;text-align:center}.topic-price{grid-column:auto;align-items:center;padding-top:17px}.topic-card:hover{transform:translateY(-4px)}
+      .service-platforms{justify-content:center}.platform-disclaimer{grid-template-columns:1fr;justify-items:center;gap:16px;text-align:center}.platform-disclaimer .platform-brands{justify-content:center}
       .service-detail{padding:24px 20px 26px}.detail-head{display:grid;justify-items:center;text-align:center}.detail-head p{text-align:center}.process-flow,.process-flow.five{grid-template-columns:1fr;gap:14px}.flow-step{min-height:0;text-align:center;padding:15px 16px}.flow-step:not(:last-child)::after,.flow-step:nth-child(3)::after{display:block;content:"↓";right:auto;left:50%;top:auto;bottom:-17px;transform:translateX(-50%)}.deliverable-head{justify-content:center}.deliverable-head::after{display:none}.deliverable-grid,.bundle-grid,.seo-package-grid{grid-template-columns:1fr}.deliverable{flex-direction:column;align-items:center;text-align:center;min-height:0}.bundle-card{text-align:center}.bundle-card-head{display:grid;justify-items:center;min-height:0}.bundle-price{text-align:center}.bundle-list li{padding-left:0;text-align:center}.bundle-list li::before{position:static;margin-right:6px}.bundle-total{grid-template-columns:1fr auto 1fr;text-align:center}.bundle-arrow{display:none}.bundle-result{grid-column:1/-1;border-left:0;border-top:1px solid rgba(255,255,255,.16);padding:14px 0 0}.seo-package{text-align:center}.seo-pages{justify-content:center}.package-close{display:grid;justify-items:center;text-align:center;padding:21px 18px}.close-features{justify-content:center}.close-price{flex:0 0 auto;padding:15px 0 0;border-left:0;border-top:1px solid rgba(255,255,255,.2);text-align:center;width:100%}.price-comparison{justify-items:center}
       .digitec-offer{padding:25px 22px;text-align:center}.offer-head{display:grid;justify-items:center}.special-benefits{grid-template-columns:1fr}.calculation-guide{display:grid;grid-template-columns:1fr;gap:6px;border-radius:18px}.calculation-guide b{line-height:1}.journey-stage{grid-template-columns:1fr;padding:20px 14px}.journey-grid{grid-template-columns:1fr}.journey-item{align-items:center;text-align:center;min-height:0}.journey-connector{margin:10px auto}.final-price-summary{grid-template-columns:1fr}.final-price-summary div{text-align:center}
       .benefit-grid,.steps{grid-template-columns:1fr}.benefit-card{text-align:center;padding:27px 22px}.benefit-list li{flex-direction:column;align-items:center;text-align:center}.step{text-align:center;min-height:0;padding:26px}.step-no{margin:auto}.step h3{margin-top:18px}.project-flow{gap:22px}.workstream,.performance-chart,.master-timeline{padding:24px 18px;text-align:center}.workstream-head,.performance-head,.timeline-head{display:grid;justify-items:center}.workstream-head p,.performance-head p,.timeline-head p{text-align:center}.stream-steps{grid-template-columns:1fr;gap:14px}.stream-step{min-height:0;text-align:center}.stream-step:not(:last-child)::after,.stream-step:nth-child(3)::after{display:block;content:"↓";right:auto;left:50%;top:auto;bottom:-17px;transform:translateX(-50%)}.curve-desktop{display:none!important}.curve-mobile{display:block!important}.curve-shell{padding:14px 8px 8px}.curve-phases{grid-template-columns:1fr 1fr}.gantt-chart{gap:24px}.gantt-dates{display:none}.gantt-lane{grid-template-columns:1fr;gap:12px;padding-top:0}.gantt-lane::before{left:50%;right:auto;top:42px;bottom:0;width:3px;height:auto;transform:translateX(-50%)}.gantt-lane-label{justify-content:center;padding:0 0 8px;font-size:16px}.gantt-task{min-height:0;text-align:center;padding:14px;border-top-width:1px;border-left:4px solid var(--lane)}.gantt-task::before{display:none}.gantt-task time{display:block;margin-bottom:5px;font-family:var(--mono);font-size:8px;font-weight:700;color:var(--lane)}.gantt-task strong{font-size:13px}.gantt-task span{font-size:10px}
@@ -475,6 +482,9 @@
               <div class="topic-title"><h3>LinkedIn-<br>Automatisierung</h3><span>Direkte Ansprache</span></div>
               <div class="topic-copy">
                 <p>Geeignete Praxisinhaber finden und Schritt für Schritt persönlich ansprechen.</p>
+                <div class="service-platforms" aria-label="Plattform: LinkedIn">
+                  <span class="platform-brand linkedin"><img src="assets/logo-linkedin.png" alt="LinkedIn"></span>
+                </div>
                 <span class="core-deliverables-label">Kernleistungen</span>
                 <ul class="core-deliverables">
                   <li>Kontaktliste mit 1.000+ LinkedIn-Ziel-Accounts</li>
@@ -533,6 +543,12 @@
               <div class="topic-copy">
                 <p><strong>SEO</strong> hilft Dr. B.-DIGITEC, Anfragen über Google zu erhalten.</p>
                 <p><strong>GEO</strong> verbessert die Sichtbarkeit in KI-Suchen.</p>
+                <!-- Official platform artwork from Google Brand Resources, ChatGPT and the Anthropic press kit. -->
+                <div class="service-platforms" aria-label="Plattformen: Google, ChatGPT und Claude">
+                  <span class="platform-brand google"><img src="assets/logo-google.webp" alt="Google"></span>
+                  <span class="platform-brand chatgpt"><img src="assets/logo-chatgpt.svg" alt=""><strong>ChatGPT</strong></span>
+                  <span class="platform-brand claude"><img src="assets/logo-claude.svg" alt="Claude"></span>
+                </div>
                 <span class="core-deliverables-label">Kernleistungen</span>
                 <ul class="core-deliverables">
                   <li>Wichtige Google-Suchbegriffe identifizieren</li>
@@ -597,7 +613,6 @@
                     <span>Digitec-Seitenumfang</span>
                     <b><s>15 Seiten</s><i aria-hidden="true">→</i><em>23 Seiten gesamt</em></b>
                   </aside>
-                  <div class="close-features"><span>Konzeption &amp; Texte</span><span>Seitendesign &amp; Umsetzung</span><span>Google &amp; KI-Optimierung</span><span>Monatliche Verbesserung &amp; Bericht</span></div>
                 </div>
                 <div class="close-price">
                   <span>Digitec-Spezial</span>
@@ -684,6 +699,18 @@
             </div>
           </div>
           <p class="offer-note">Alle Preise zuzüglich gesetzlicher Umsatzsteuer. SEO und LinkedIn sind auch separat buchbar.</p>
+        </aside>
+        <aside class="platform-disclaimer reveal" role="note" aria-label="Digitales Wachstum durch Vertrieb und Marketing über Google, ChatGPT, Claude und LinkedIn">
+          <div class="platform-disclaimer-copy">
+            <span>Digitales Wachstum</span>
+            <strong>Vertrieb und Marketing über</strong>
+          </div>
+          <div class="platform-brands">
+            <span class="platform-brand google"><img src="assets/logo-google.webp" alt="Google"></span>
+            <span class="platform-brand chatgpt"><img src="assets/logo-chatgpt.svg" alt=""><strong>ChatGPT</strong></span>
+            <span class="platform-brand claude"><img src="assets/logo-claude.svg" alt="Claude"></span>
+            <span class="platform-brand linkedin"><img src="assets/logo-linkedin.png" alt="LinkedIn"></span>
+          </div>
         </aside>
       </div>
     </section>

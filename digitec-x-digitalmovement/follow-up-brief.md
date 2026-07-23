@@ -25,6 +25,8 @@
 
 Geeignete Praxisinhaber finden und Schritt für Schritt persönlich ansprechen.
 
+**Plattform:** ![LinkedIn](assets/logo-linkedin.png)
+
 **Kernleistungen**
 
 - Kontaktliste mit 1.000+ LinkedIn-Ziel-Accounts
@@ -73,6 +75,8 @@ Praxen sammeln → Inhaber finden und prüfen → Kontakte aufwärmen → Kontak
 
 **GEO** verbessert die Sichtbarkeit in KI-Suchen.
 
+**Plattformen:** ![Google](assets/logo-google.webp) · ![ChatGPT](assets/logo-chatgpt.svg) ChatGPT · ![Claude](assets/logo-claude.svg)
+
 **Kernleistungen**
 
 - wichtige Google-Suchbegriffe identifizieren
@@ -111,7 +115,7 @@ Top-Suchbegriffe finden → neue Seiten planen → Texte schreiben → Seiten ge
 
 Jedes Paket läuft sechs Monate.
 
-> **Paket 2 empfohlen:** Growth · 15 neue Seiten · Konzeption und Texte · Seitendesign und Umsetzung · Google- und KI-Optimierung · monatliche Verbesserung und Bericht.  
+> **Paket 2 empfohlen:** Growth · 15 neue Seiten.  
 > **Digitec-Seitenumfang:** ~~15 Seiten~~ → ***23 Seiten gesamt***.  
 > **Digitec-Spezial:** ~~2.499 € / Monat~~ → **30 % · 749,70 € Ersparnis** → **1.749,30 € / Monat**.  
 > 6 Monate Mindestvertragslaufzeit. Hinweis: Die Webseite ist ab Paket 2 (Growth) enthalten.  
@@ -126,6 +130,9 @@ Ein erster visueller Entwurf zeigt, wie Leistungen, Ablauf und Vorteile auf eine
 **Regulär:** ab 7.499 € einmalig
 
 > **Ab Paket 2 (Growth) enthalten:** Die Webseite kommt ohne Extra-Kosten hinzu: ~~7.499 €~~ **0 €**.
+
+> **Digitales Wachstum – Vertrieb und Marketing über**  
+> ![Google](assets/logo-google.webp) · ![ChatGPT](assets/logo-chatgpt.svg) ChatGPT · ![Claude](assets/logo-claude.svg) · ![LinkedIn](assets/logo-linkedin.png)
 
 ## Angebot für Digitec
 
