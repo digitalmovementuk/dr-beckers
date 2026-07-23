@@ -2,7 +2,6 @@
 
 Client-facing work for Dr. B.-Digitec.
 
-- Homepage prototype v1: https://digitalmovement.uk/dr-beckers/homepage-prototype-v1/
-- SEO audit: https://digitalmovement.uk/dr-beckers/seo-audit/
-- Digital Movement value overview: https://digitalmovement.uk/dr-beckers/value-by-digitalmovement/
-
+- Homepage prototype v1: http://digitalmovement.uk/dr-beckers/homepage-prototype-v1/
+- SEO audit: http://digitalmovement.uk/dr-beckers/seo-audit/
+- Digital Movement value overview: http://digitalmovement.uk/dr-beckers/value-by-digitalmovement/
